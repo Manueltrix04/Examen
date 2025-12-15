@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DataSet1" targetNamespace="http://tempuri.org/DataSet1.xsd" xmlns:mstns="http://tempuri.org/DataSet1.xsd" xmlns="http://tempuri.org/DataSet1.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DataSet1" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="DataSet1" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DataSet1">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Alumnos" msprop:Generator_RowEvHandlerName="AlumnosRowChangeEventHandler" msprop:Generator_RowDeletedName="AlumnosRowDeleted" msprop:Generator_RowDeletingName="AlumnosRowDeleting" msprop:Generator_RowEvArgName="AlumnosRowChangeEvent" msprop:Generator_TablePropName="Alumnos" msprop:Generator_RowChangedName="AlumnosRowChanged" msprop:Generator_UserTableName="Alumnos" msprop:Generator_RowChangingName="AlumnosRowChanging" msprop:Generator_RowClassName="AlumnosRow" msprop:Generator_TableClassName="AlumnosDataTable" msprop:Generator_TableVarName="tableAlumnos">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="id" msprop:Generator_ColumnPropNameInTable="idColumn" msprop:Generator_ColumnPropNameInRow="id" msprop:Generator_UserColumnName="id" msprop:Generator_ColumnVarNameInTable="columnid" type="xs:string" minOccurs="0" />
+              <xs:element name="num_control" msprop:Generator_ColumnPropNameInTable="num_controlColumn" msprop:Generator_ColumnPropNameInRow="num_control" msprop:Generator_UserColumnName="num_control" msprop:Generator_ColumnVarNameInTable="columnnum_control" type="xs:string" minOccurs="0" />
+              <xs:element name="Nombre" msprop:Generator_ColumnPropNameInTable="NombreColumn" msprop:Generator_ColumnPropNameInRow="Nombre" msprop:Generator_UserColumnName="Nombre" msprop:Generator_ColumnVarNameInTable="columnNombre" type="xs:string" minOccurs="0" />
+              <xs:element name="A_Paterno" msprop:Generator_ColumnPropNameInTable="A_PaternoColumn" msprop:Generator_ColumnPropNameInRow="A_Paterno" msprop:Generator_UserColumnName="A_Paterno" msprop:Generator_ColumnVarNameInTable="columnA_Paterno" type="xs:string" minOccurs="0" />
+              <xs:element name="A_Materno" msprop:Generator_ColumnPropNameInTable="A_MaternoColumn" msprop:Generator_ColumnPropNameInRow="A_Materno" msprop:Generator_UserColumnName="A_Materno" msprop:Generator_ColumnVarNameInTable="columnA_Materno" type="xs:string" minOccurs="0" />
+              <xs:element name="Carrera" msprop:Generator_ColumnPropNameInTable="CarreraColumn" msprop:Generator_ColumnPropNameInRow="Carrera" msprop:Generator_UserColumnName="Carrera" msprop:Generator_ColumnVarNameInTable="columnCarrera" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
